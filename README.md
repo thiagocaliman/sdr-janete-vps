@@ -19,6 +19,8 @@ Tudo roda na **sua própria VPS**: o app, o banco de dados e os arquivos. Você 
 
 **Jeito mais fácil: com o seu agente de IA.** Se você usa ChatGPT, Claude, Claude Code, Codex ou um editor com o **Hostinger Connector**, baixe o arquivo [GUIA-JANETE-AGENTE-HOSTINGER.md](GUIA-JANETE-AGENTE-HOSTINGER.md), anexe numa conversa nova e mande o pedido que está no topo dele. O agente lista as suas VPS, aponta o subdomínio e te acompanha no Web Console, um passo por vez.
 
+**WhatsApp pela Evolution API (opcional).** Para conectar um número por QR code com a Evolution na mesma VPS da Janete, use o guia separado [GUIA-EVOLUTION-AGENTE-HOSTINGER.md](GUIA-EVOLUTION-AGENTE-HOSTINGER.md): anexe no seu agente depois que a Janete estiver no ar e mande o pedido que está no topo dele. Quem usa Z-API, Meta oficial ou Zernio não precisa dele.
+
 Para fazer sozinho, você precisa de:
 
 1. Uma VPS **Ubuntu 24.04** (na Hostinger, a KVM 2 ou maior).
