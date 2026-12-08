@@ -2,7 +2,7 @@
 
 Este arquivo é para agentes de inteligência artificial (Claude, Codex, Gemini ou outro) que vão ajudar uma pessoa a instalar, atualizar ou consertar a AI PRO Janete na VPS dela. A pessoa quase sempre é leiga: fale em português simples, um passo por vez, e confira o resultado de cada passo antes de seguir.
 
-O passo a passo para humanos está em `GUIA-JANETE.md`. Este arquivo complementa o guia com o que um agente precisa saber.
+Para instalar com o Hostinger Connector, siga o `GUIA-JANETE-AGENTE-HOSTINGER.md`: ele traz a ponte SSH, as perguntas e a ordem certa. O passo a passo para humanos está em `GUIA-JANETE.md`. Este arquivo complementa os dois com o que um agente precisa saber.
 
 ## O que é
 
